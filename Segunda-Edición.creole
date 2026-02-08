@@ -1,0 +1,39 @@
+Welcome to the Pensamiento-Abierto2 wiki!
+Introducción
+Bienvenido a la Wiki de Pensamiento Abierto2.
+Este espacio está dedicado a documentar la estructura, objetivos y evolución del proyecto. Aquí encontrarás información sobre cómo está organizado el blog, cómo desplegarlo en Vercel y cuáles son los próximos pasos.
+
+raiz/
+  api/nuevo-comentario.js        # Función para manejar nuevos comentarios
+  articulos/                     # Contiene los artículos del blog
+    articulo1.html
+    articulo n.html
+  componentes/                   # Bloques reutilizables (footer, formulario)
+    footer.html
+    formulario-comentario.html
+  css/                           # Hojas de estilo
+    estilos.css
+    formulario.css
+    comentarios-publicados.css
+  js/                            # Scripts de interacción
+    comentarios.js
+  script.js                      # Script principal en la raíz
+  Favicon.ico
+  index.html                     # Página principal del blog
+
+Objetivos: Consolidar un espacio digital que combine relatos, evidencias y reflexiones en un formato accesible y replicable, garantizando la autenticidad de cada publicación y la interacción ética con la comunidad.
+
+Evolución del proyecto
+El proyecto Pensamiento Abierto2 se desarrolla como una continuidad de la primera edición, manteniendo la esencia de los artículos según la visión del autor y adaptándose a nuevas disposiciones técnicas y comunitarias.
+
+Publicación de artículos
+La lógica del programa asegura que los artículos se publiquen de manera automática cada 6 días aproximadamente, lo que garantiza un progreso gradual y sostenido.
+
+La estructura técnica del blog facilita que los contenidos se expongan sin intervención manual constante, reforzando la autonomía del proyecto.
+
+Despliegue en Vercel
+La primera versión del blog ya estaba publicada, lo que facilitó el proceso de despliegue de la segunda edición.
+Vercel se conectó directamente con el repositorio en GitHub, permitiendo que el proyecto se enlazara sin necesidad de configuraciones complejas.
+Desde el directorio local inicializado en Git, cada vez que se realiza un push hacia el repositorio, Vercel detecta automáticamente los cambios y actualiza el sitio en producción.
+Este mecanismo asegura que el proyecto se mantenga siempre sincronizado con el código fuente, garantizando un flujo de trabajo ágil y transparente.
+
