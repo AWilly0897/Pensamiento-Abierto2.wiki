@@ -31,9 +31,67 @@ La lógica del programa asegura que los artículos se publiquen de manera autom�
 
 La estructura técnica del blog facilita que los contenidos se expongan sin intervención manual constante, reforzando la autonomía del proyecto.
 
+Como parte de la organización encontramos: Navegación entre artículos
+La navegación está diseñada para mantener coherencia: Index.html Solo muestra la flecha hacia el primer artículo: <a href="articulos/articulo1.html">Artículo siguiente ⟶</a>
+
+Artículo 1 en adelante
+Cada artículo incluye flechas hacia atrás y adelante: 
+<nav class="navegacion-articulos" role="navigation" aria-label="Navegación entre artículos">
+  <ul>
+    <li><a href="../index.html">⟵ Volver al inicio</a></li>
+    <li><a href="articulo2.html">Artículo siguiente ⟶</a></li>
+  </ul>
+</nav>
+
+Artículo 2 y siguientes. Se mantiene el patrón:
+
+<ul>
+  <li><a href="articulo1.html">⟵ Artículo anterior</a></li>
+  <li><a href="articulo3.html">Artículo siguiente ⟶</a></li>
+</ul>
+
 Despliegue en Vercel
 La primera versión del blog ya estaba publicada, lo que facilitó el proceso de despliegue de la segunda edición.
 Vercel se conectó directamente con el repositorio en GitHub, permitiendo que el proyecto se enlazara sin necesidad de configuraciones complejas.
 Desde el directorio local inicializado en Git, cada vez que se realiza un push hacia el repositorio, Vercel detecta automáticamente los cambios y actualiza el sitio en producción.
 Este mecanismo asegura que el proyecto se mantenga siempre sincronizado con el código fuente, garantizando un flujo de trabajo ágil y transparente.
 
+Gestión de comentarios con GitHub Issues
+En la segunda edición del proyecto Pensamiento Abierto2, la gestión de comentarios evolucionó hacia un modelo más transparente y persistente, utilizando directamente la infraestructura de GitHub Issues. Esta decisión reemplazó el uso inicial de Render utilizado en la primera edicion, que ofrecía un servicio limitado en tiempo y capacidad.
+
+Flujo de comentarios
+El usuario completa el formulario de comentarios en el blog. 
+
+API
+El archivo api/nuevo-comentario.js recibe la solicitud enviada desde el formulario y actúa como puente entre el frontend y GitHub
+
+GitHub Issues
+La API crea un nuevo Issue en el repositorio, registrando el comentario como parte del historial del proyecto.
+
+Publicación automática
+Los comentarios almacenados en los Issues se recuperan y se muestran en la sección “Comentarios publicados” de cada artículo, garantizando visibilidad inmediata.
+
+Ventajas del modelo
+Persistencia sin límite: los comentarios quedan almacenados en GitHub, sin restricciones temporales. Salvo la caducidad puesta por el autor dada la creación de un token que protege las acciones realizadas por los usuarios. Y para garantizar algún despropósito. Esto hace el debido comportamiento de que cada 30 días se realice un nuevo token.
+
+Transparencia comunitaria: cada comentario es un Issue, visible y gestionable dentro del repositorio.
+
+Automatización: el sistema expone los comentarios en el blog sin intervención manual.
+
+Integración con el desarrollo: los lectores participan directamente en el espacio donde se gestiona el proyecto, reforzando la interacción ética y colaborativa.
+
+Próximos pasos
+- Documentar la lógica de validación de comentarios antes de su publicación.
+- Implementar filtros para evitar duplicados o spam.
+- Estilizar la sección de comentarios con comentarios-publicados.css para mejorar la experiencia visual.
+- Explorar la posibilidad de vincular los Issues con LinkedIn, ampliando la interacción comunitaria.
+
+
+
+
+
+
+El formulario envía la información a api/nuevo-comentario.js.
+El servidor guarda el comentario.
+comentarios.js actualiza la lista en el bloque #lista-publicados.
+El comentario aparece en la sección de cada artículo.
