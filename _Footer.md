@@ -1,0 +1,1 @@
+Segunda edición de pensamiento abierto · © 2026 Ernesto I. Lora. Todos los derechos reservados.
