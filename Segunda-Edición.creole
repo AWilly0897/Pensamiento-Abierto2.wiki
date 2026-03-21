@@ -1,6 +1,6 @@
-Welcome to the Pensamiento-Abierto2 wiki!
+Welcome to the Pensamiento-Abierto-Segunda-Edición.wiki!
 Introducción
-Bienvenido a la Wiki de Pensamiento Abierto2.
+Bienvenido a la Wiki de Pensamiento Abierto Segunda Edición
 Este espacio está dedicado a documentar la estructura, objetivos y evolución del proyecto. Aquí encontrarás información sobre cómo está organizado el blog, cómo desplegarlo en Vercel y cuáles son los próximos pasos.
 
 raiz/
@@ -57,7 +57,7 @@ Desde el directorio local inicializado en Git, cada vez que se realiza un push h
 Este mecanismo asegura que el proyecto se mantenga siempre sincronizado con el código fuente, garantizando un flujo de trabajo ágil y transparente.
 
 Gestión de comentarios con GitHub Issues
-En la segunda edición del proyecto Pensamiento Abierto2, la gestión de comentarios evolucionó hacia un modelo más transparente y persistente, utilizando directamente la infraestructura de GitHub Issues. Esta decisión reemplazó el uso inicial de Render utilizado en la primera edicion, que ofrecía un servicio limitado en tiempo y capacidad.
+En la segunda edición del proyecto Pensamiento Abierto Segunda Edición, la gestión de comentarios evolucionó hacia un modelo más transparente y persistente, utilizando directamente la infraestructura de GitHub Issues. Esta decisión reemplazó el uso inicial de Render utilizado en la primera edición, que ofrecía un servicio limitado en tiempo y capacidad.
 
 Flujo de comentarios
 El usuario completa el formulario de comentarios en el blog. 
